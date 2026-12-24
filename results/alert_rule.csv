@@ -1,0 +1,9 @@
+sample,cadence,cycles,crossings,preceded_by_alert,median_lead,at_least_min_notice,alert_without_crossing
+stocks,every fifth observation,9483,2521,0.87386,22,0.726696,0.225797
+stocks,every observation,9483,2521,0.976597,23,0.808409,0.269894
+fx,every fifth observation,2574,615,0.892683,14,0.715447,0.137315
+fx,every observation,2574,615,0.986992,16,0.829268,0.173558
+crypto,every fifth observation,2146,419,0.794749,16,0.610979,0.192241
+crypto,every observation,2146,419,0.935561,14,0.73031,0.225246
+indicators,every fifth observation,968,249,0.767068,15,0.614458,0.141864
+indicators,every observation,968,249,0.871486,16,0.690763,0.182197

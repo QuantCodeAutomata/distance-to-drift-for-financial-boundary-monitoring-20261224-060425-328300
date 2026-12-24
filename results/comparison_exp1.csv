@@ -1,0 +1,33 @@
+sample,setting,metric,paper,replication,verdict
+stocks,Table 1,series,87,87.0,reproduced
+stocks,Table 1,observations,5031,5031.0,reproduced
+stocks,Table 1,annualised_volatility,0.29,0.289,reproduced
+stocks,Table 1,excess_kurtosis,11.5,11.59,reproduced
+stocks,Table 1,tail_ratio,110,109.9,reproduced
+stocks,Table 1,squared_autocorrelation,0.21,0.193,reproduced
+stocks,Table 1,cycles,9483,9483.0,reproduced
+stocks,Table 1,forecasts,408830,408689.0,reproduced
+fx,Table 1,series,18,18.0,reproduced
+fx,Table 1,observations,6770,6770.0,reproduced
+fx,Table 1,annualised_volatility,0.10,0.101,reproduced
+fx,Table 1,excess_kurtosis,7.5,7.50,reproduced
+fx,Table 1,tail_ratio,68,67.6,reproduced
+fx,Table 1,squared_autocorrelation,0.14,0.143,reproduced
+fx,Table 1,cycles,2574,2574.0,reproduced
+fx,Table 1,forecasts,111159,111159.0,reproduced
+crypto,Table 1,series,37,37.0,reproduced
+crypto,Table 1,observations,2922,2922.0,reproduced
+crypto,Table 1,annualised_volatility,1.11,1.144,reproduced
+crypto,Table 1,excess_kurtosis,11.0,12.88,partially reproduced
+crypto,Table 1,tail_ratio,103,102.7,reproduced
+crypto,Table 1,squared_autocorrelation,0.15,0.163,reproduced
+crypto,Table 1,cycles,2146,2146.0,reproduced
+crypto,Table 1,forecasts,94208,94009.0,reproduced
+indicators,Table 1,series,8,8.0,reproduced
+indicators,Table 1,observations,5503,5503.0,reproduced
+indicators,Table 1,excess_kurtosis,15.6,15.62,reproduced
+indicators,Table 1,tail_ratio,96,96.1,reproduced
+indicators,Table 1,squared_autocorrelation,0.19,0.186,reproduced
+indicators,Table 1,cycles,968,968.0,reproduced
+indicators,Table 1,forecasts,41815,41815.0,reproduced
+all,Section 4.1,total_observations,712000,711680.0,reproduced

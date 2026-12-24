@@ -1,0 +1,11 @@
+metric,value
+boundary,0.24130362423369653
+fall,0.2143969379544829
+rise,0.27290746219375217
+crossing_date,2020-03-09
+crossing_offset,42
+largest_probability_first_weeks,2.716540463798303e-05
+smallest_median_time_first_weeks,1169.642763295636
+probability_seven_days_before,0.06656671760557209
+probability_day_before,0.820491361840807
+median_time_day_before,3.3955007328572813

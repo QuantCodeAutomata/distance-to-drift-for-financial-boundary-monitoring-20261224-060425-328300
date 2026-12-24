@@ -1,0 +1,47 @@
+sample,setting,metric,paper,replication,verdict
+stocks,"Table 3, h=5",auc_dd,0.973,0.9740,reproduced
+stocks,"Table 3, h=5",auc_proximity,0.955,0.9558,reproduced
+stocks,"Table 3, h=15",auc_dd,0.926,0.9273,reproduced
+stocks,"Table 3, h=15",auc_proximity,0.899,0.8998,reproduced
+stocks,"Table 3, h=30",auc_dd,0.879,0.8810,reproduced
+stocks,"Table 3, h=30",auc_proximity,0.858,0.8586,reproduced
+stocks,"Table 3, h=60",auc_dd,0.830,0.8341,reproduced
+stocks,"Table 3, h=60",auc_proximity,0.805,0.8065,reproduced
+fx,"Table 3, h=5",auc_dd,0.984,0.9842,reproduced
+fx,"Table 3, h=5",auc_proximity,0.975,0.9753,reproduced
+fx,"Table 3, h=15",auc_dd,0.955,0.9549,reproduced
+fx,"Table 3, h=15",auc_proximity,0.935,0.9354,reproduced
+fx,"Table 3, h=30",auc_dd,0.917,0.9174,reproduced
+fx,"Table 3, h=30",auc_proximity,0.889,0.8890,reproduced
+fx,"Table 3, h=60",auc_dd,0.849,0.8484,reproduced
+fx,"Table 3, h=60",auc_proximity,0.806,0.8056,reproduced
+crypto,"Table 3, h=5",auc_dd,0.963,0.9620,reproduced
+crypto,"Table 3, h=5",auc_proximity,0.952,0.9512,reproduced
+crypto,"Table 3, h=15",auc_dd,0.900,0.8994,reproduced
+crypto,"Table 3, h=15",auc_proximity,0.878,0.8770,reproduced
+crypto,"Table 3, h=30",auc_dd,0.832,0.8309,reproduced
+crypto,"Table 3, h=30",auc_proximity,0.798,0.7984,reproduced
+crypto,"Table 3, h=60",auc_dd,0.759,0.7585,reproduced
+crypto,"Table 3, h=60",auc_proximity,0.701,0.7029,reproduced
+indicators,"Table 3, h=5",auc_dd,0.958,0.9582,reproduced
+indicators,"Table 3, h=5",auc_proximity,0.936,0.9358,reproduced
+indicators,"Table 3, h=15",auc_dd,0.884,0.8837,reproduced
+indicators,"Table 3, h=15",auc_proximity,0.841,0.8410,reproduced
+indicators,"Table 3, h=30",auc_dd,0.841,0.8410,reproduced
+indicators,"Table 3, h=30",auc_proximity,0.790,0.7901,reproduced
+indicators,"Table 3, h=60",auc_dd,0.814,0.8134,reproduced
+indicators,"Table 3, h=60",auc_proximity,0.760,0.7602,reproduced
+all,Distance to Drift,horizons where the score beats |Y|/L,16 of 16,16 of 16,reproduced
+all,Distance to Drift,smallest AUC gain at h=5,0.009 to 0.022,0.0089,reproduced
+all,Distance to Drift,largest AUC gain at h=5,0.009 to 0.022,0.0224,reproduced
+all,Distance to Drift,smallest AUC gain at h=60,0.025 to 0.058,0.0276,reproduced
+all,Distance to Drift,largest AUC gain at h=60,0.025 to 0.058,0.0557,reproduced
+all,Distance to Drift,significant gains,4,5.0,partially reproduced
+all,Distance to Drift,"significant gains, indicators",3,3.0,reproduced
+all,Equation (8),horizons where the score beats |Y|/L,16 of 16,16 of 16,reproduced
+all,Equation (8),smallest AUC gain at h=5,0.009 to 0.022,0.0089,reproduced
+all,Equation (8),largest AUC gain at h=5,0.009 to 0.022,0.0223,reproduced
+all,Equation (8),smallest AUC gain at h=60,0.025 to 0.058,0.0257,reproduced
+all,Equation (8),largest AUC gain at h=60,0.025 to 0.058,0.0555,reproduced
+all,Equation (8),significant gains,4,4.0,reproduced
+all,Equation (8),"significant gains, indicators",3,3.0,reproduced

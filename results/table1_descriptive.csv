@@ -1,0 +1,5 @@
+sample,series,total_observations,observations,annualised_volatility,excess_kurtosis,tail_ratio,squared_autocorrelation,cycles,forecasts
+stocks,87,437697,5031,0.289253,11.5947,109.851,0.192655,9483,408689
+fx,18,121856,6770,0.101011,7.49688,67.6361,0.142686,2574,111159
+crypto,37,108051,2922,1.14388,12.8832,102.69,0.162766,2146,94009
+indicators,8,44076,5503,,15.6233,96.1234,0.185541,968,41815

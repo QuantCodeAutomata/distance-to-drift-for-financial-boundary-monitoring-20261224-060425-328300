@@ -1,0 +1,33 @@
+sample,setting,metric,paper,replication,verdict
+stocks,every fifth observation,preceded_by_alert,0.97,0.874,reproduced
+stocks,every fifth observation,median_lead,22,22.0,reproduced
+stocks,every fifth observation,at_least_min_notice,0.81,0.727,partially reproduced
+stocks,every fifth observation,alert_without_crossing,0.27,0.226,partially reproduced
+stocks,every observation,preceded_by_alert,0.97,0.977,reproduced
+stocks,every observation,median_lead,22,23.0,reproduced
+stocks,every observation,at_least_min_notice,0.81,0.808,reproduced
+stocks,every observation,alert_without_crossing,0.27,0.270,reproduced
+fx,every fifth observation,preceded_by_alert,0.99,0.893,reproduced
+fx,every fifth observation,median_lead,16,14.0,partially reproduced
+fx,every fifth observation,at_least_min_notice,0.83,0.715,partially reproduced
+fx,every fifth observation,alert_without_crossing,0.17,0.137,partially reproduced
+fx,every observation,preceded_by_alert,0.99,0.987,reproduced
+fx,every observation,median_lead,16,16.0,reproduced
+fx,every observation,at_least_min_notice,0.83,0.829,reproduced
+fx,every observation,alert_without_crossing,0.17,0.174,reproduced
+crypto,every fifth observation,preceded_by_alert,0.93,0.795,partially reproduced
+crypto,every fifth observation,median_lead,14,16.0,partially reproduced
+crypto,every fifth observation,at_least_min_notice,0.72,0.611,partially reproduced
+crypto,every fifth observation,alert_without_crossing,0.22,0.192,partially reproduced
+crypto,every observation,preceded_by_alert,0.93,0.936,reproduced
+crypto,every observation,median_lead,14,14.0,reproduced
+crypto,every observation,at_least_min_notice,0.72,0.730,reproduced
+crypto,every observation,alert_without_crossing,0.22,0.225,reproduced
+indicators,every fifth observation,preceded_by_alert,0.87,0.767,partially reproduced
+indicators,every fifth observation,median_lead,16,15.0,reproduced
+indicators,every fifth observation,at_least_min_notice,0.69,0.614,partially reproduced
+indicators,every fifth observation,alert_without_crossing,0.18,0.142,partially reproduced
+indicators,every observation,preceded_by_alert,0.87,0.871,reproduced
+indicators,every observation,median_lead,16,16.0,reproduced
+indicators,every observation,at_least_min_notice,0.69,0.691,reproduced
+indicators,every observation,alert_without_crossing,0.18,0.182,reproduced

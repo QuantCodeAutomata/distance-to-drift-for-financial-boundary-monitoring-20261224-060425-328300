@@ -1,0 +1,10 @@
+sample,setting,metric,paper,replication,verdict
+stocks,Figure 1,boundary,0.243,0.2413,reproduced
+stocks,Figure 1,fall,0.22,0.214,reproduced
+stocks,Figure 1,rise,0.28,0.273,reproduced
+stocks,Figure 1,probability_seven_days_before,0.05,0.067,partially reproduced
+stocks,Figure 1,probability_day_before,0.81,0.820,reproduced
+stocks,Figure 1,median_time_day_before,4,3.4,partially reproduced
+stocks,Figure 1,crossing date,2020-03-09,2020-03-09,reproduced
+stocks,Figure 1,probability in the first 5 weeks,below 0.001,at most 2.7e-05,reproduced
+stocks,Figure 1,median time to crossing in the first 5 weeks,above 200 days,at least 1170,reproduced

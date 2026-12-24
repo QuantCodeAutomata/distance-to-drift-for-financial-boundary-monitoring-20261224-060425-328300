@@ -1,0 +1,19 @@
+sample,setting,metric,paper,replication,verdict
+stocks,"Table 4, p=0.25",observed_fraction,"0.25 [0.21, 0.29]",0.247,reproduced
+stocks,"Table 4, p=0.5",observed_fraction,"0.45 [0.41, 0.50]",0.453,reproduced
+stocks,"Table 4, p=0.75",observed_fraction,"0.73 [0.70, 0.77]",0.735,reproduced
+stocks,Table 4,largest |observed - p| at most 0.07,yes,0.047,reproduced
+fx,"Table 4, p=0.25",observed_fraction,"0.31 [0.21, 0.39]",0.309,reproduced
+fx,"Table 4, p=0.5",observed_fraction,"0.56 [0.44, 0.65]",0.560,reproduced
+fx,"Table 4, p=0.75",observed_fraction,"0.78 [0.66, 0.87]",0.784,reproduced
+fx,Table 4,largest |observed - p| at most 0.07,yes,0.060,reproduced
+crypto,"Table 4, p=0.25",observed_fraction,"0.17 [0.10, 0.28]",0.175,reproduced
+crypto,"Table 4, p=0.5",observed_fraction,"0.31 [0.20, 0.47]",0.316,reproduced
+crypto,"Table 4, p=0.75",observed_fraction,"0.55 [0.40, 0.69]",0.549,reproduced
+crypto,Table 4,crossings arrive later than predicted,observed below p,"0.18, 0.32, 0.55",reproduced
+indicators,"Table 4, p=0.25",observed_fraction,"0.32 [0.25, 0.38]",0.320,reproduced
+indicators,"Table 4, p=0.5",observed_fraction,"0.45 [0.32, 0.58]",0.453,reproduced
+indicators,"Table 4, p=0.75",observed_fraction,"0.71 [0.58, 0.79]",0.710,reproduced
+indicators,Table 4,largest |observed - p| at most 0.07,yes,0.070,reproduced
+all,Table 4,smallest median horizon,54,54.0,reproduced
+all,Table 4,largest median horizon,73,74.2,reproduced
