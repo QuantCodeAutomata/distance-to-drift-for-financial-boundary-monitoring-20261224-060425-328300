@@ -283,6 +283,12 @@ def _load_crypto(coins: list[str], start: str, end: str) -> tuple[dict, dict]:
     return closes, {"sources": sources, "failures": {}, "massive_incomplete": replaced}
 
 
+def load_crypto_yahoo(coins: list[str], start: str, end: str) -> dict[str, pd.Series]:
+    """Daily closes of crypto-assets from Yahoo Finance, the source named in Section 4.1."""
+    yahoo = load_yahoo_closes([f"{c}-USD" for c in coins], start, end)
+    return {coin: yahoo[f"{coin}-USD"] for coin in coins if f"{coin}-USD" in yahoo}
+
+
 def _load_fx(names: list[str], start: str, end: str) -> tuple[dict, dict]:
     ids = dict(config.FX_SERIES)
     with ThreadPoolExecutor(MAX_PARALLEL) as pool:

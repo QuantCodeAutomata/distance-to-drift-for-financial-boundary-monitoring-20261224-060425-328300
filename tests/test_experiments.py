@@ -4,8 +4,8 @@ import numpy as np
 import pytest
 
 from conftest import SLICE_DESIGN, SLICES
-from exp import exp1_descriptive, exp2_calibration, exp3_probabilities, exp4_alerts, exp5_timing, exp6_ranking
-from exp import exp7_example
+from exp import check_crypto_source, exp1_descriptive, exp2_calibration, exp3_probabilities, exp4_alerts
+from exp import exp5_timing, exp6_ranking, exp7_example
 from src import config
 from src.boundary import normal_multiplier
 from src.monitoring import SampleRun, cycle_multipliers
@@ -59,3 +59,22 @@ def test_example_cycle(market_runs: dict[str, SampleRun]) -> None:
     assert 1 <= summary["crossing_offset"] <= run.design.horizon
     assert path["probability"].iloc[: summary["crossing_offset"]].between(0, 1).all()
     assert path["probability"].iloc[summary["crossing_offset"] :].isna().all()
+
+
+def test_crypto_source_check_metrics(market_runs: dict[str, SampleRun]) -> None:
+    metrics = check_crypto_source.crypto_metrics(market_runs["crypto"])
+    assert set(check_crypto_source.paper_crypto_values()) == set(metrics)
+
+
+def test_boundary_sensitivity_probability_falls_with_wider_boundary(market_runs: dict[str, SampleRun]) -> None:
+    run = market_runs["stocks"]
+    own = run.cycles["series"] == config.EXAMPLE_TICKER
+    excess = run.cycles["departure"].to_numpy() - cycle_multipliers(run, config.ALPHA_MAIN, "feedback")
+    cycle = run.cycles[own].iloc[int(np.argmax(excess[own.to_numpy()]))]
+    path, summary = exp7_example.analyse(run, origin=str(cycle["origin_date"].date()))
+    if summary["crossing_offset"] < 7:
+        pytest.skip("the slice cycle crosses in fewer than seven observations")
+    table = exp7_example.boundary_sensitivity(
+        path, summary, {"narrow": summary["boundary"], "wide": 1.1 * summary["boundary"]})
+    assert table["probability_day_before"].iloc[1] <= table["probability_day_before"].iloc[0]
+    assert table["median_time_day_before"].iloc[1] > table["median_time_day_before"].iloc[0]

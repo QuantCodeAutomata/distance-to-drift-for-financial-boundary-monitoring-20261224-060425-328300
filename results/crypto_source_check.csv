@@ -1,0 +1,29 @@
+metric,paper,main_data,yahoo_only
+series,37,37,37
+observations,2922,2922,2922
+annualised_volatility,1.11,1.14388,1.10596
+excess_kurtosis,11,12.8832,10.9791
+tail_ratio,103,102.69,102.69
+squared_autocorrelation,0.15,0.162766,0.148963
+cycles,2146,2146,2146
+forecasts,94208,94009,94208
+po_formula_h5,0.72,0.716913,0.714778
+po_mapped_h5,1.22,1.18485,1.22176
+brier_skill_formula_h5,0.19,0.167793,0.188514
+po_formula_h15,0.85,0.861221,0.852846
+po_mapped_h15,1.33,1.24963,1.3247
+brier_skill_formula_h15,0.11,0.11026,0.113419
+po_formula_h30,0.92,0.924133,0.916711
+po_mapped_h30,1.37,1.27413,1.36502
+brier_skill_formula_h30,0.08,0.0822135,0.0803964
+po_formula_h60,0.97,0.971762,0.966517
+po_mapped_h60,1.42,1.31138,1.41672
+brier_skill_formula_h60,0.03,0.0284426,0.0258988
+preceded_by_alert (every fifth observation),0.93,0.794749,0.784841
+median_lead (every fifth observation),14,16,15
+at_least_min_notice (every fifth observation),0.72,0.610979,0.596577
+alert_without_crossing (every fifth observation),0.22,0.192241,0.188256
+preceded_by_alert (every observation),0.93,0.935561,0.929095
+median_lead (every observation),14,14,14
+at_least_min_notice (every observation),0.72,0.73031,0.718826
+alert_without_crossing (every observation),0.22,0.225246,0.221647

@@ -1,0 +1,3 @@
+case,boundary,probability_seven_days_before,probability_day_before,median_time_day_before
+replicated boundary,0.241304,0.0665667,0.820491,3.3955
+boundary printed in the paper,0.243,0.0632506,0.807695,3.90685

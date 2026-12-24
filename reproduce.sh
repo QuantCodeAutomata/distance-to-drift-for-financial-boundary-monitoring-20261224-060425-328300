@@ -11,3 +11,4 @@ python -m exp.exp4_alerts
 python -m exp.exp5_timing
 python -m exp.exp6_ranking
 python -m exp.exp7_example
+python -m exp.check_crypto_source
